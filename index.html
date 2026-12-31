@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NetShare: send files between phone and laptop without internet</title>
+<meta name="description" content="Free app to send photos, videos, files and messages between Android phones and Windows laptops over their own Wi-Fi. No account, no cloud, no mobile data.">
+<link rel="icon" href="img/logo.svg">
+<style>
+@font-face { font-family: Saira; src: url(fonts/saira.ttf); font-weight: 400; font-display: swap }
+@font-face { font-family: Saira; src: url(fonts/saira_semibold.ttf); font-weight: 600; font-display: swap }
+@font-face { font-family: SairaHead; src: url(fonts/saira_italic.ttf); font-display: swap }
+:root { color-scheme: dark; --aqua: #8fe5d6; --soft: #b3b9bd; --card: #2a2d30; --line: #3d4246 }
+* { box-sizing: border-box }
+body { margin: 0; color: #f2f4f4; background: #202225; font: 1.0625rem/1.6 Saira, system-ui, "Segoe UI", sans-serif }
+main, footer { max-width: 68rem; margin: auto; padding: 0 1.25rem }
+h1, h2, .get b { font-family: SairaHead, Saira, system-ui, sans-serif; line-height: 1.15; text-wrap: balance }
+h1 { font-size: clamp(2.2rem, 6vw, 3.7rem); margin: 1.4rem 0 1rem }
+h2 { font-size: 1.9rem; margin: 5rem 0 1.4rem }
+h3 { font-size: 1.15rem; font-weight: 600; margin: 0 0 .3rem }
+p { margin: 0 0 1rem; max-width: 38rem } a { color: var(--aqua) }
+.quiet { color: var(--soft) }
+.top { display: grid; grid-template-columns: 1.3fr 1fr; gap: 3rem; align-items: center; padding-top: 3.5rem }
+.top > img { width: min(17rem, 100%); height: auto; justify-self: center; border-radius: 1.8rem; border: 1px solid var(--line) }
+.mark { width: 4.2rem; height: auto; border-radius: 1rem }
+.gets { display: flex; flex-wrap: wrap; gap: .8rem; margin: 1.8rem 0 1rem }
+.get { flex: 1 1 14rem; padding: 1rem 1.3rem; border-radius: 1.1rem; color: #11201d; background: var(--aqua); text-decoration: none; line-height: 1.4 }
+.get:hover { filter: brightness(1.08) } a:focus-visible { outline: 3px solid #fff; outline-offset: 3px }
+.get b { display: block; font-size: 1.25rem }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 2rem 2.5rem } .facts p { margin: 0; color: var(--soft) }
+.wide { display: block; width: 100%; height: auto; border-radius: 1.1rem; border: 1px solid var(--line); margin-top: 4rem }
+.pairs { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1rem }
+.pairs > div { background: var(--card); border: 1px solid var(--line); border-radius: 1.1rem; padding: 1.3rem 1.4rem }
+.how { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 2.5rem }
+li { margin-bottom: .55rem } li::marker { color: var(--aqua) } ol, ul { padding-left: 1.3rem; margin: 0 }
+footer { padding: 4rem 1.25rem 3rem; font-size: .95rem }
+@media (max-width: 48rem) { .top { grid-template-columns: 1fr; padding-top: 2rem } h2 { margin-top: 3.5rem } .wide { margin-top: 3rem } }
+</style>
+</head>
+<body>
+<main>
+  <div class="top">
+    <div>
+      <img class="mark" src="img/logo.svg" width="108" height="108" alt="">
+      <h1>Send files between phone and laptop, without internet</h1>
+      <p>NetShare sends photos, videos, files and messages straight from one device to the other, over a hotspot or a shared Wi-Fi.</p>
+      <div class="gets">
+        <a class="get" href="https://github.com/muiztakey2005/netshare/releases/latest/download/NetShare-android.apk"><b>Download for Android</b>Android 11 or later, 39 MB</a>
+        <a class="get" href="https://github.com/muiztakey2005/netshare/releases/latest/download/NetShare-windows.exe"><b>Download for Windows</b>Windows 10 or 11, 64-bit, 15 MB</a>
+      </div>
+      <p class="quiet">Free. No account, no ads, no mobile data.</p>
+    </div>
+    <img src="img/phone.webp" width="540" height="1200" alt="NetShare on a phone, connected to a laptop, with photos and a message that were just sent">
+  </div>
+
+  <img class="wide" src="img/laptop.webp" width="1325" height="900" alt="The same photos and message in the Windows app" loading="lazy">
+
+  <h2>How to connect</h2>
+  <div class="pairs">
+    <div><h3>Phone and laptop</h3><ol>
+      <li>Turn on the phone's hotspot.</li>
+      <li>Connect the laptop's Wi-Fi to it.</li>
+      <li>Scan the laptop's code with NetShare on the phone, or type its six digits.</li></ol></div>
+    <div><h3>Phone and phone</h3><ol>
+      <li>Choose Sender on one phone and Receiver on the other.</li>
+      <li>Turn on the sender's hotspot and connect the receiver to it.</li>
+      <li>Scan the sender's code.</li></ol></div>
+    <div><h3>Laptop and laptop</h3><ol>
+      <li>Choose Sender on one laptop and Receiver on the other.</li>
+      <li>Turn on the sender's Mobile hotspot and connect the receiver to it.</li>
+      <li>Type the sender's code.</li></ol></div>
+  </div>
+  <p class="quiet" style="margin-top:1.2rem">Once connected, both devices can send.</p>
+
+  <h2>What it does</h2>
+  <div class="facts">
+    <div><h3>Sends anything</h3><p>Photos, videos, any other files and messages. From the laptop, whole folders too.</p></div>
+    <div><h3>Pauses and goes on</h3><p>Pause or resume on either device. If the connection breaks, the transfer continues from where it was.</p></div>
+    <div><h3>Encrypts everything</h3><p>Every connection is encrypted, and only devices that were paired with the code can connect.</p></div>
+    <div><h3>Keeps no copy online</h3><p>Nothing is uploaded to a server. Files go only to the device you chose.</p></div>
+    <div><h3>Keeps the quality</h3><p>Photos and videos arrive as the same files, not made smaller.</p></div>
+    <div><h3>Ends when you say so</h3><p>Stop sharing disconnects both devices. The next connection needs a new code.</p></div>
+  </div>
+
+  <h2>How to install</h2>
+  <div class="how">
+    <div><h3>Android</h3><ol>
+      <li>Download the APK and open it.</li>
+      <li>Your phone warns that it is not from the Play Store. Allow your browser to install apps, then tap Install.</li>
+      <li>For a new version, install it over the old one.</li></ol></div>
+    <div><h3>Windows</h3><ol>
+      <li>Download the app and open it. There is nothing to install.</li>
+      <li>Windows may say "Windows protected your PC", because the app has no paid certificate. Choose More info, then Run anyway.</li>
+      <li>Keep the file in a folder of your choice and open it from there.</li></ol></div>
+  </div>
+
+  <h2>Good to know</h2>
+  <ul>
+    <li>Speed depends on the Wi-Fi of both devices. 5 GHz is much faster than 2.4 GHz, so choose 5 GHz in the hotspot's settings if both devices have it.</li>
+    <li>This is an early version. Connecting two phones or two laptops is new and has had little testing on real devices.</li>
+    <li>Use the same version of NetShare on both devices.</li>
+    <li>For two laptops, Windows Firewall may block the connection. NetShare then shows an Allow button.</li>
+    <li>The code has not been checked by an outside security expert.</li>
+    <li>There is no version for iPhone or Mac.</li>
+    <li>Other apps are also called NetShare. This one is made by Muiz Takey and has nothing to do with them.</li>
+  </ul>
+</main>
+<footer class="quiet">
+  <a href="https://github.com/muiztakey2005/netshare/releases">All versions and checksums</a> · <a href="THIRD-PARTY.md">Open source software used</a>
+</footer>
+</body>
+</html>
