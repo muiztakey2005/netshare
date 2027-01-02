@@ -59,6 +59,7 @@ Unchanged, from [crates.io](https://crates.io), where the source and licence tex
 | [clipboard-win](https://crates.io/crates/clipboard-win) 5.5.1 | BSL-1.0 |
 | [cobs](https://crates.io/crates/cobs) 0.3.0 | MIT OR Apache-2.0 |
 | [codespan-reporting](https://crates.io/crates/codespan-reporting) 0.13.1 | Apache-2.0 |
+| [color_quant](https://crates.io/crates/color_quant) 1.1.0 | MIT |
 | [const-oid](https://crates.io/crates/const-oid) 0.10.3 | Apache-2.0 OR MIT |
 | [constant_time_eq](https://crates.io/crates/constant_time_eq) 0.6.2 | CC0-1.0 OR MIT-0 OR Apache-2.0 |
 | [cookie](https://crates.io/crates/cookie) 0.18.4 | MIT OR Apache-2.0 |
@@ -110,6 +111,7 @@ Unchanged, from [crates.io](https://crates.io), where the source and licence tex
 | [getrandom](https://crates.io/crates/getrandom) 0.2.17 | MIT OR Apache-2.0 |
 | [getrandom](https://crates.io/crates/getrandom) 0.3.4 | MIT OR Apache-2.0 |
 | [getrandom](https://crates.io/crates/getrandom) 0.4.4 | MIT OR Apache-2.0 |
+| [gif](https://crates.io/crates/gif) 0.14.2 | MIT OR Apache-2.0 |
 | [glob](https://crates.io/crates/glob) 0.3.4 | MIT OR Apache-2.0 |
 | [goblin](https://crates.io/crates/goblin) 0.8.2 | MIT |
 | [hash32](https://crates.io/crates/hash32) 0.2.1 | MIT OR Apache-2.0 |
@@ -136,6 +138,7 @@ Unchanged, from [crates.io](https://crates.io), where the source and licence tex
 | [if-addrs](https://crates.io/crates/if-addrs) 0.15.0 | MIT OR BSD-3-Clause |
 | [if-addrs](https://crates.io/crates/if-addrs) 0.16.0 | MIT OR BSD-3-Clause |
 | [image](https://crates.io/crates/image) 0.25.10 | MIT OR Apache-2.0 |
+| [image-webp](https://crates.io/crates/image-webp) 0.2.5 | MIT OR Apache-2.0 |
 | [indexmap](https://crates.io/crates/indexmap) 1.9.3 | Apache-2.0 OR MIT |
 | [indexmap](https://crates.io/crates/indexmap) 2.15.0 | Apache-2.0 OR MIT |
 | [infer](https://crates.io/crates/infer) 0.22.0 | MIT |
@@ -183,6 +186,7 @@ Unchanged, from [crates.io](https://crates.io), where the source and licence tex
 | [proc-macro2](https://crates.io/crates/proc-macro2) 1.0.109 | MIT OR Apache-2.0 |
 | [pxfm](https://crates.io/crates/pxfm) 0.2.4 | BSD-3-Clause OR Apache-2.0 |
 | [qrcode](https://crates.io/crates/qrcode) 0.15.0 | MIT OR Apache-2.0 |
+| [quick-error](https://crates.io/crates/quick-error) 2.0.1 | MIT/Apache-2.0 |
 | [quick-xml](https://crates.io/crates/quick-xml) 0.42.0 | MIT |
 | [quote](https://crates.io/crates/quote) 1.0.47 | MIT OR Apache-2.0 |
 | [rand_core](https://crates.io/crates/rand_core) 0.6.4 | MIT OR Apache-2.0 |
@@ -296,6 +300,7 @@ Unchanged, from [crates.io](https://crates.io), where the source and licence tex
 | [webview2-com-macros](https://crates.io/crates/webview2-com-macros) 0.8.1 | MIT |
 | [webview2-com-sys](https://crates.io/crates/webview2-com-sys) 0.39.1 | MIT |
 | [weedle2](https://crates.io/crates/weedle2) 5.0.0 | MIT |
+| [weezl](https://crates.io/crates/weezl) 0.1.12 | MIT OR Apache-2.0 |
 | [winapi-util](https://crates.io/crates/winapi-util) 0.1.11 | Unlicense OR MIT |
 | [window-vibrancy](https://crates.io/crates/window-vibrancy) 0.8.1 | Apache-2.0 OR MIT |
 | [windows](https://crates.io/crates/windows) 0.62.2 | MIT OR Apache-2.0 |
@@ -330,3 +335,5 @@ Unchanged, from [crates.io](https://crates.io), where the source and licence tex
 | [zstd](https://crates.io/crates/zstd) 0.14.6 | BSD-3-Clause |
 | [zstd-safe](https://crates.io/crates/zstd-safe) 8.5.0 | BSD-3-Clause |
 | [zstd-sys](https://crates.io/crates/zstd-sys) 2.2.1+zstd.1.6.0 | BSD-3-Clause AND BSD-2-Clause |
+| [zune-core](https://crates.io/crates/zune-core) 0.5.6 | MIT OR Apache-2.0 OR Zlib |
+| [zune-jpeg](https://crates.io/crates/zune-jpeg) 0.5.19 | MIT OR Apache-2.0 OR Zlib |
